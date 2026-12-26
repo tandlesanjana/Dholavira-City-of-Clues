@@ -1,76 +1,89 @@
-# Dholavira: City of Clues 🏛️
+# 🏛️ Dholavira: City of Clues
 
-> An interactive archaeological mystery game that turns the history and engineering of the Harappan city of Dholavira into an evidence-led exploration experience.
+<p align="center">
+  <strong>THE PAST IS HIDING CLUES. CAN YOU UNCOVER THEM?</strong>
+  <br />
+  An interactive archaeological mystery inspired by the ancient Harappan city of Dholavira.
+  <br /><br />
+  <img src="https://img.shields.io/badge/Explore-3D%20World-8B6F47?style=for-the-badge" alt="Explore 3D World" />
+  <img src="https://img.shields.io/badge/Investigate-Discover%20Clues-C18B4A?style=for-the-badge" alt="Investigate" />
+  <img src="https://img.shields.io/badge/Learn-Play%20With%20History-557A6A?style=for-the-badge" alt="Learn" />
+</p>
 
-Explore a 3D reconstruction-inspired environment, investigate archaeological clues, and solve challenges based on the water-management systems and craft traditions of the Indus Valley Civilization.
+<p align="center">
+  <em>Explore an ancient city. Follow the evidence. Reconstruct the story.</em>
+</p>
 
-## 🎮 About the Game
+---
 
-**Dholavira: City of Clues** places the player in the role of an archaeological investigator exploring the ancient settlement on Khadir Bet in the Great Rann of Kutch, Gujarat. The game combines exploration, evidence collection, interactive puzzles, and short learning activities to make archaeological concepts easier to understand.
+## 🧩 Your Mission, Investigator!
 
-Rather than presenting history as a collection of facts, the game follows an investigation cycle:
+What can a reservoir tell us about an ancient civilization? How were carnelian beads made? What stories are hidden in the ruins of Dholavira?
 
-**Explore → Inspect → Collect Evidence → Solve a Challenge → Reconstruct → Learn**
+Step into the role of an archaeological investigator and discover the answers. Explore a 3D environment inspired by the Harappan settlement, inspect archaeological features, collect evidence, and solve challenges based on the engineering and craftsmanship of the Indus Valley Civilization.
 
-The experience is designed as an educational *serious game*: gameplay is connected to archaeological themes, and the in-game archive provides supporting notes and source references.
+This isn't history from a textbook — it's history you get to investigate!
 
-## ✨ Key Features
+## 🎮 The Gameplay Loop
 
-### 1. Interactive 3D Exploration
-- Explore a 3D environment inspired by the archaeological landscape and built structures of Dholavira.
-- Switch between **third-person**, **isometric**, and **drone** camera perspectives.
-- Use camera zoom, reset, focus, and time-of-day controls.
-- Switch between the 3D exploration scene, a cinematic showcase, and a 2D cartographic survey-plan view.
+<p align="center">
+  <strong>🧭 EXPLORE</strong> &nbsp; → &nbsp;
+  <strong>🔎 INSPECT</strong> &nbsp; → &nbsp;
+  <strong>📜 COLLECT EVIDENCE</strong> &nbsp; → &nbsp;
+  <strong>🧠 SOLVE</strong> &nbsp; → &nbsp;
+  <strong>🏺 RECONSTRUCT</strong> &nbsp; → &nbsp;
+  <strong>💡 LEARN</strong>
+</p>
 
-### 2. Evidence-Based Investigation
-- Inspect archaeological features and discover clues across the environment.
-- Review evidence cards containing descriptions, archaeological context, materials, period information, and source citations.
-- Track collected clues through the Evidence Board.
-- Maintain an editable Field Notes journal during exploration.
+## ✨ What Can You Discover?
 
-### 3. Interactive Learning Missions
-
-| Mission | Theme | Challenge |
-| --- | --- | --- |
-| **Restore the Water System** | Water management and civil engineering | Collect evidence and reconstruct the sequence of Dholavira's water-harvesting and storage network. |
-| **The Artisan's Challenge** | Craft technology and material science | Explore carnelian bead production and reconstruct the use of specialist drill tools and techniques. |
-
-The first mission focuses on the logic of water collection, sediment control, channels, reservoirs, and controlled access. The second introduces the materials and processes associated with Harappan bead-making.
-
-### 4. Knowledge Archive
-- Unlock topic-based Knowledge Cards as missions are completed.
-- Explore additional topics including Dholavira's urban planning and the famous ten-sign Indus inscription.
-- Read concise explanations connected to the game's evidence and references.
-
-### 5. Progress and Accessibility
-- Save game progress locally through the game's state-management system.
-- Track collected evidence, completed missions, and unlocked knowledge.
-- Use hints when a puzzle becomes difficult.
-- Adjust difficulty, sound, and text size in Settings.
-- Record pre-game and post-game knowledge-test scores through the Evaluation section.
-
-## 🧭 How to Play
-
-1. **Start the investigation** and enter the Dholavira exploration environment.
-2. **Explore the site** and inspect highlighted archaeological features.
-3. **Collect evidence** to add discoveries to the Evidence Board.
-4. **Read the field notes and archive entries** to understand the historical context behind each clue.
-5. **Complete the mission challenge** by arranging or selecting the appropriate components and sequence.
-6. **Review the result** and unlock the related Knowledge Card.
-
-## 🛠️ Tech Stack
-
-| Area | Technologies |
+| Feature | What's waiting for you |
 | --- | --- |
-| Frontend | React 19, TypeScript |
-| 3D rendering | Three.js |
-| Build tool and development server | Vite 8 |
-| Styling | Tailwind CSS 4 |
-| Icons | Lucide React |
-| Animation | Motion |
-| Deployment configuration | Vercel |
+| 🌍 **Explore the ancient city** | Navigate a 3D environment with third-person, isometric, and drone camera perspectives. Switch to a cinematic showcase or a 2D cartographic survey-plan view. |
+| 🔍 **Become a clue hunter** | Inspect archaeological features, discover clues, and collect evidence cards with context, materials, period information, and source references. |
+| 🗂️ **Build your Evidence Board** | Keep track of discoveries and use your Field Notes journal to record what you learn. |
+| 🧩 **Take on missions** | Solve challenges inspired by Dholavira's water systems and Harappan craft traditions. |
+| 📚 **Unlock the Knowledge Archive** | Discover topic-based Knowledge Cards covering urban planning, the ten-sign Indus inscription, and more. |
+| ⚙️ **Make it your adventure** | Use hints, adjust difficulty, sound, and text size, and track your learning through pre-game and post-game evaluations. |
 
-## 📁 Project Structure
+## 🏺 Choose Your Investigation
+
+### 💧 Mission 01 — Restore the Water System
+**Theme:** Water management & civil engineering
+
+Dholavira is known for its impressive water-management infrastructure. Gather clues and piece together how water could be collected, channelled, managed, and stored across the settlement.
+
+*Your challenge: connect the evidence and reconstruct the water system.*
+
+### 💎 Mission 02 — The Artisan's Challenge
+**Theme:** Craft technology & material science
+
+Follow the story of Harappan craftsmanship through carnelian bead production. Explore materials, specialist tools, and the techniques behind this ancient craft.
+
+*Your challenge: investigate the evidence and reconstruct the craft process.*
+
+## 🕹️ How to Play
+
+1. 🚪 **Enter the site** — Start your investigation in the Dholavira environment.
+2. 👀 **Look closely** — Explore the surroundings and inspect highlighted archaeological features.
+3. 🧾 **Gather clues** — Add discoveries to your Evidence Board.
+4. 📖 **Connect the dots** — Read Field Notes and archive entries to understand the historical context.
+5. 🧩 **Crack the challenge** — Arrange or select the right components and sequence to complete your mission.
+6. 🎉 **Unlock knowledge** — Review your result and discover the related Knowledge Card.
+
+## 🧰 Built With
+
+| Part | Technology |
+| --- | --- |
+| ⚛️ Frontend | React 19, TypeScript |
+| 🧊 3D world | Three.js |
+| ⚡ Development & build | Vite 8 |
+| 🎨 Styling | Tailwind CSS 4 |
+| ✨ Animation | Motion |
+| 🧩 Icons | Lucide React |
+| ☁️ Deployment configuration | Vercel |
+
+## 🗺️ Project Map
 
 ```text
 Dholavira-City-of-Clues/
@@ -78,12 +91,12 @@ Dholavira-City-of-Clues/
 ├── src/
 │   ├── assets/             # Visual assets
 │   ├── components/
-│   │   ├── common/         # HUD, archive, evidence and utility modals
-│   │   ├── game3d/         # 3D scene, game HUD and inspection interface
-│   │   ├── missions/       # Water and artisan mission components
-│   │   └── screens/        # Start screen, map and game instructions
+│   │   ├── common/         # HUD, archive, evidence & utility modals
+│   │   ├── game3d/         # 3D scene, game HUD & inspection interface
+│   │   ├── missions/       # Water and artisan missions
+│   │   └── screens/        # Start screen, map & instructions
 │   ├── context/            # Game state and progress management
-│   ├── data/               # Missions, evidence, knowledge and quiz content
+│   ├── data/               # Missions, evidence, knowledge & quiz content
 │   ├── types/              # TypeScript game types
 │   ├── utils/              # Shared utilities and audio
 │   ├── App.tsx
@@ -96,28 +109,28 @@ Dholavira-City-of-Clues/
 └── vite.config.ts
 ```
 
-## 🚀 Getting Started
+## 🚀 Run the Adventure Locally
 
-### Prerequisites
-- Node.js (18 or later recommended)
+Ready to explore? Get the project running on your machine.
+
+### You'll need
+- [Node.js](https://nodejs.org/) (18 or later recommended)
 - npm
 
-### Installation
-
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/tandlesanjana/Dholavira-City-of-Clues.git
 cd Dholavira-City-of-Clues
 ```
 
-Install dependencies:
+### 2. Install the dependencies
 
 ```bash
 npm install
 ```
 
-Start the development server:
+### 3. Start the development server
 
 ```bash
 npm run dev
@@ -125,44 +138,38 @@ npm run dev
 
 Open the local URL shown in your terminal. The Vite development server is configured to use port **3000**.
 
-### Build for Production
+### 🏗️ Build & Check
 
 ```bash
-npm run build
+npm run build    # Create the production build
+npm run preview  # Preview the production build
+npm run lint     # Run the TypeScript check
 ```
 
-Preview the production build locally:
+## ☁️ Deploy with Vercel
 
-```bash
-npm run preview
-```
+1. Import this repository into [Vercel](https://vercel.com/).
+2. Select **Vite** as the framework preset.
+3. Set the build command to `npm run build`.
+4. Set the output directory to `dist`.
+5. Deploy — and share your archaeological adventure!
 
-Run the TypeScript check:
+## 📜 A Note on History
 
-```bash
-npm run lint
-```
+Dholavira was a major Harappan settlement on Khadir Bet in present-day Gujarat. Its remains offer fascinating evidence of planned urban spaces, stone architecture, water-management infrastructure, craft production, and the still-undeciphered Indus script.
 
-## ☁️ Deployment
+The game turns selected archaeological themes into interactive learning activities. Some systems are simplified into playable models; they are educational interpretations, not exact simulations of every historical process.
 
-The repository includes a `vercel.json` configuration for Vite deployment.
+## 🎯 Why This Project?
 
-1. Import this GitHub repository into Vercel.
-2. Set the framework preset to **Vite**.
-3. Use `npm run build` as the build command.
-4. Set `dist` as the output directory.
-5. Deploy the project.
-
-## 📚 Historical Context
-
-Dholavira was a major Harappan settlement located on Khadir Bet in present-day Gujarat. Its archaeological remains provide evidence of carefully planned urban spaces, substantial stone architecture, water-management infrastructure, craft production, and the still-undeciphered Indus script.
-
-The game uses these themes as the basis for its exploration and learning activities. Some interactions simplify complex archaeological systems into playable models; these reconstructions are intended to teach underlying concepts and should not be treated as exact simulations of every historical process.
-
-## 🎯 Project Goal
-
-To make archaeological heritage more approachable through interactive exploration and problem-solving, while encouraging players to connect historical evidence with engineering, technology, and everyday life in the ancient Indus Valley Civilization.
+To make archaeological heritage more approachable through exploration and problem-solving — and to help players see the connections between history, engineering, technology, and everyday life in the ancient Indus Valley.
 
 ---
 
-**Repository:** [tandlesanjana/Dholavira-City-of-Clues](https://github.com/tandlesanjana/Dholavira-City-of-Clues)
+<p align="center">
+  <strong>🗝️ Every clue tells a story. Every discovery brings the past closer.</strong>
+  <br /><br />
+  Made with curiosity for the mysteries of the past.
+  <br />
+  <a href="https://github.com/tandlesanjana/Dholavira-City-of-Clues">⭐ Explore the repository</a>
+</p>
