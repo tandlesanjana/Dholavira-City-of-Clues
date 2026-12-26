@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="430" viewBox="0 0 1400 430">
+  <defs>
+    <linearGradient id="sand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6E9D2"/>
+      <stop offset="0.55" stop-color="#E8CBA2"/>
+      <stop offset="1" stop-color="#D5A878"/>
+    </linearGradient>
+    <pattern id="grain" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="7" r="1.2" fill="#8B6040" opacity=".13"/>
+      <circle cx="22" cy="25" r="1" fill="#8B6040" opacity=".1"/>
+    </pattern>
+  </defs>
+  <rect width="1400" height="430" rx="28" fill="url(#sand)"/>
+  <rect width="1400" height="430" rx="28" fill="url(#grain)"/>
+  <path d="M0 340 Q180 300 340 340 T680 330 T1040 340 T1400 310 V430 H0Z" fill="#B77B51" opacity=".28"/>
+  <path d="M0 370 Q220 335 440 370 T880 360 T1400 355 V430 H0Z" fill="#8B6047" opacity=".22"/>
+  <g fill="none" stroke="#8B6047" stroke-width="3" opacity=".42">
+    <path d="M60 45h1280M60 385h1280"/>
+    <path d="M75 58v28m18-28v28m18-28v28m18-28v28m18-28v28m18-28v28"/>
+    <path d="M1240 344v28m18-28v28m18-28v28m18-28v28m18-28v28m18-28v28"/>
+  </g>
+  <g transform="translate(1090 95)" opacity=".48" fill="none" stroke="#80583F" stroke-width="7">
+    <path d="M0 210V70h220v140M18 70V30h184v40M40 30V0h140v30"/>
+    <path d="M55 210v-78a55 55 0 0 1 110 0v78"/>
+    <path d="M25 95h170M25 170h170"/>
+  </g>
+  <g fill="#8A563C" opacity=".7">
+    <circle cx="1030" cy="112" r="5"/><circle cx="1000" cy="145" r="3"/><circle cx="1060" cy="155" r="4"/>
+  </g>
+  <text x="100" y="145" fill="#68442F" font-family="Georgia,serif" font-size="27" letter-spacing="5">AN INTERACTIVE ARCHAEOLOGICAL MYSTERY</text>
+  <text x="96" y="222" fill="#503421" font-family="Georgia,serif" font-size="66" font-weight="bold">Dholavira:</text>
+  <text x="96" y="294" fill="#503421" font-family="Georgia,serif" font-size="66" font-weight="bold">City of Clues</text>
+  <text x="100" y="345" fill="#704A32" font-family="Arial,sans-serif" font-size="25" font-weight="bold" letter-spacing="1.5">THE PAST IS HIDING CLUES. CAN YOU UNCOVER THEM?</text>
+  <text x="100" y="390" fill="#704A32" font-family="Arial,sans-serif" font-size="19">Explore an ancient city • Follow the evidence • Reconstruct the story</text>
+</svg>
