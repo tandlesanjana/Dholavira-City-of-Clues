@@ -10,6 +10,10 @@
 
 ---
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/sand-dune-divider.svg" alt="Layered, textured sand dunes" width="100%" />
+</p>
+
 ## 🧩 Your Mission, Investigator!
 
 What can a reservoir tell us about an ancient civilization? How were carnelian beads made? What stories are hidden in the ruins of Dholavira?
@@ -17,6 +21,10 @@ What can a reservoir tell us about an ancient civilization? How were carnelian b
 Step into the role of an archaeological investigator and discover the answers. Explore a 3D environment inspired by the Harappan settlement, inspect archaeological features, collect evidence, and solve challenges based on the engineering and craftsmanship of the Indus Valley Civilization.
 
 This isn't history from a textbook — it's history you get to investigate!
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/sand-dune-divider.svg" alt="Layered, textured sand dunes" width="100%" />
+</p>
 
 ## 🎮 The Gameplay Loop
 
@@ -29,6 +37,10 @@ This isn't history from a textbook — it's history you get to investigate!
   <strong>💡 LEARN</strong>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/sand-dune-divider.svg" alt="Layered, textured sand dunes" width="100%" />
+</p>
+
 ## ✨ What Can You Discover?
 
 | Feature | What's waiting for you |
@@ -39,6 +51,10 @@ This isn't history from a textbook — it's history you get to investigate!
 | 🧩 **Take on missions** | Solve challenges inspired by Dholavira's water systems and Harappan craft traditions. |
 | 📚 **Unlock the Knowledge Archive** | Discover topic-based Knowledge Cards covering urban planning, the ten-sign Indus inscription, and more. |
 | ⚙️ **Make it your adventure** | Use hints, adjust difficulty, sound, and text size, and track your learning through pre-game and post-game evaluations. |
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/sand-dune-divider.svg" alt="Layered, textured sand dunes" width="100%" />
+</p>
 
 ## 🏺 Choose Your Investigation
 
@@ -56,6 +72,10 @@ Follow the story of Harappan craftsmanship through carnelian bead production. Ex
 
 *Your challenge: investigate the evidence and reconstruct the craft process.*
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/sand-dune-divider.svg" alt="Layered, textured sand dunes" width="100%" />
+</p>
+
 ## 🕹️ How to Play
 
 1. 🚪 **Enter the site** — Start your investigation in the Dholavira environment.
@@ -64,6 +84,10 @@ Follow the story of Harappan craftsmanship through carnelian bead production. Ex
 4. 📖 **Connect the dots** — Read Field Notes and archive entries to understand the historical context.
 5. 🧩 **Crack the challenge** — Arrange or select the right components and sequence to complete your mission.
 6. 🎉 **Unlock knowledge** — Review your result and discover the related Knowledge Card.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/sand-dune-divider.svg" alt="Layered, textured sand dunes" width="100%" />
+</p>
 
 ## 🧰 Built With
 
@@ -77,6 +101,10 @@ Follow the story of Harappan craftsmanship through carnelian bead production. Ex
 | 🧩 Icons | Lucide React |
 | ☁️ Deployment configuration | Vercel |
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/sand-dune-divider.svg" alt="Layered, textured sand dunes" width="100%" />
+</p>
+
 ## 🗺️ Project Map
 
 ```text
@@ -84,6 +112,7 @@ Dholavira-City-of-Clues/
 ├── public/
 ├── docs/
 │   ├── dholavira-readme-banner.svg
+│   ├── sand-dune-divider.svg
 │   ├── explore-3d-world.svg
 │   ├── investigate-clues.svg
 │   └── learn-through-history.svg
@@ -107,6 +136,10 @@ Dholavira-City-of-Clues/
 ├── vercel.json
 └── vite.config.ts
 ```
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/sand-dune-divider.svg" alt="Layered, textured sand dunes" width="100%" />
+</p>
 
 ## 🚀 Run the Adventure Locally
 
@@ -145,6 +178,10 @@ npm run preview  # Preview the production build
 npm run lint     # Run the TypeScript check
 ```
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/sand-dune-divider.svg" alt="Layered, textured sand dunes" width="100%" />
+</p>
+
 ## ☁️ Deploy with Vercel
 
 1. Import this repository into [Vercel](https://vercel.com/).
@@ -153,11 +190,19 @@ npm run lint     # Run the TypeScript check
 4. Set the output directory to `dist`.
 5. Deploy — and share your archaeological adventure!
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/sand-dune-divider.svg" alt="Layered, textured sand dunes" width="100%" />
+</p>
+
 ## 📜 A Note on History
 
 Dholavira was a major Harappan settlement on Khadir Bet in present-day Gujarat. Its remains offer fascinating evidence of planned urban spaces, stone architecture, water-management infrastructure, craft production, and the still-undeciphered Indus script.
 
 The game turns selected archaeological themes into interactive learning activities. Some systems are simplified into playable models; they are educational interpretations, not exact simulations of every historical process.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/sand-dune-divider.svg" alt="Layered, textured sand dunes" width="100%" />
+</p>
 
 ## 🎯 Why This Project?
 
