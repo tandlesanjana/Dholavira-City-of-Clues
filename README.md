@@ -1,18 +1,12 @@
-<table>
-  <tr>
-    <td align="center" bgcolor="#F1E3CC">
-      <h1>🏛️ Dholavira: City of Clues</h1>
-      <h3>THE PAST IS HIDING CLUES. CAN YOU UNCOVER THEM?</h3>
-      <p>An interactive archaeological mystery inspired by the ancient Harappan city of Dholavira.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Explore-3D%20World-8B6F47?style=for-the-badge" alt="Explore 3D World" />
-        <img src="https://img.shields.io/badge/Investigate-Discover%20Clues-C18B4A?style=for-the-badge" alt="Investigate" />
-        <img src="https://img.shields.io/badge/Learn-Play%20With%20History-557A6A?style=for-the-badge" alt="Learn" />
-      </p>
-      <p><em>Explore an ancient city. Follow the evidence. Reconstruct the story.</em></p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/dholavira-readme-banner.svg" alt="Dholavira: City of Clues — The past is hiding clues. Can you uncover them?" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Explore-3D%20World-8B6F47?style=for-the-badge" alt="Explore 3D World" />
+  <img src="https://img.shields.io/badge/Investigate-Discover%20Clues-C18B4A?style=for-the-badge" alt="Investigate" />
+  <img src="https://img.shields.io/badge/Learn-Play%20With%20History-557A6A?style=for-the-badge" alt="Learn" />
+</p>
 
 ---
 
@@ -88,6 +82,8 @@ Follow the story of Harappan craftsmanship through carnelian bead production. Ex
 ```text
 Dholavira-City-of-Clues/
 ├── public/
+├── docs/
+│   └── dholavira-readme-banner.svg
 ├── src/
 │   ├── assets/             # Visual assets
 │   ├── components/
