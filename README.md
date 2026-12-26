@@ -94,7 +94,6 @@ Step into the role of an archaeological investigator. Explore a 3D environment i
 | Styling | Tailwind CSS 4 |
 | Animation | Motion |
 | Icons | Lucide React |
-| Generative AI integration | Google GenAI SDK |
 | Deployment | Vercel |
 
 ### Project structure
