@@ -8,6 +8,12 @@
   <a href="https://dholavira-city-of-clues.vercel.app/"><img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/learn-through-history.svg" alt="Learn Through History" width="32%" /></a>
 </p>
 
+<p align="center">
+  <a href="https://dholavira-city-of-clues.vercel.app/"><strong>▶ Play the experience</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/tandlesanjana/Dholavira-City-of-Clues"><strong>View source code</strong></a>
+</p>
+
 ---
 
 <p align="center">
@@ -16,17 +22,13 @@
 
 ## 🧩 Your Mission, Investigator!
 
-What can a reservoir tell us about an ancient civilization? How were carnelian beads made? What stories are hidden in the ruins of Dholavira?
+What can a reservoir reveal about an ancient civilization? How were carnelian beads made? What stories are hidden among the ruins of Dholavira?
 
-Step into the role of an archaeological investigator and discover the answers. Explore a 3D environment inspired by the Harappan settlement, inspect archaeological features, collect evidence, and solve challenges based on the engineering and craftsmanship of the Indus Valley Civilization.
+Step into the role of an archaeological investigator. Explore a 3D environment inspired by the Harappan settlement, inspect archaeological features, gather evidence, and solve interactive challenges based on the engineering and craftsmanship of the Indus Valley Civilization.
 
-This isn't history from a textbook — it's history you get to investigate!
+**This is history you investigate, not just history you read.**
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/sand-dune-divider.svg" alt="Layered, textured sand dunes" width="100%" />
-</p>
-
-## 🎮 The Gameplay Loop
+## 🎮 How the Investigation Unfolds
 
 <p align="center">
   <strong>🧭 EXPLORE</strong> &nbsp; → &nbsp;
@@ -37,183 +39,145 @@ This isn't history from a textbook — it's history you get to investigate!
   <strong>💡 LEARN</strong>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/sand-dune-divider.svg" alt="Layered, textured sand dunes" width="100%" />
-</p>
+### Explore the ancient city
 
-## ✨ What Can You Discover?
+- Move through a 3D environment using third-person, isometric, and drone camera perspectives.
+- Switch to a cinematic showcase or a 2D survey-plan view.
+- Inspect highlighted archaeological features and discover evidence in context.
 
-| Feature | What's waiting for you |
-| --- | --- |
-| 🌍 **Explore the ancient city** | Navigate a 3D environment with third-person, isometric, and drone camera perspectives. Switch to a cinematic showcase or a 2D cartographic survey-plan view. |
-| 🔍 **Become a clue hunter** | Inspect archaeological features, discover clues, and collect evidence cards with context, materials, period information, and source references. |
-| 🗂️ **Build your Evidence Board** | Keep track of discoveries and use your Field Notes journal to record what you learn. |
-| 🧩 **Take on missions** | Solve challenges inspired by Dholavira's water systems and Harappan craft traditions. |
-| 📚 **Unlock the Knowledge Archive** | Discover topic-based Knowledge Cards covering urban planning, the ten-sign Indus inscription, and more. |
-| ⚙️ **Make it your adventure** | Use hints, adjust difficulty, sound, and text size, and track your learning through pre-game and post-game evaluations. |
+### Investigate and learn
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/sand-dune-divider.svg" alt="Layered, textured sand dunes" width="100%" />
-</p>
+- Collect evidence cards with details about materials, periods, and sources.
+- Track discoveries on the Evidence Board and record observations in Field Notes.
+- Explore the Knowledge Archive for topics such as urban planning and the Indus script.
+- Use hints and adjustable settings to support the investigation.
 
 ## 🏺 Choose Your Investigation
 
-### 💧 Mission 01 — Restore the Water System
-**Theme:** Water management & civil engineering
-
-Dholavira is known for its impressive water-management infrastructure. Gather clues and piece together how water could be collected, channelled, managed, and stored across the settlement.
-
-*Your challenge: connect the evidence and reconstruct the water system.*
-
-### 💎 Mission 02 — The Artisan's Challenge
-**Theme:** Craft technology & material science
-
-Follow the story of Harappan craftsmanship through carnelian bead production. Explore materials, specialist tools, and the techniques behind this ancient craft.
-
-*Your challenge: investigate the evidence and reconstruct the craft process.*
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/sand-dune-divider.svg" alt="Layered, textured sand dunes" width="100%" />
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💧 Mission 01</h3>
+      <h3>Restore the Water System</h3>
+      <p><strong>Investigation theme:</strong> Water management &amp; civil engineering</p>
+      <p>Dholavira is renowned for its water-management infrastructure. Examine clues to understand how water could be collected, channelled, managed, and stored across the settlement.</p>
+      <p><em>Your task: connect the evidence and reconstruct the water system.</em></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💎 Mission 02</h3>
+      <h3>The Artisan's Challenge</h3>
+      <p><strong>Investigation theme:</strong> Craft technology &amp; material science</p>
+      <p>Follow the story of Harappan craftsmanship through carnelian bead production. Investigate materials, specialist tools, and the techniques behind this ancient craft.</p>
+      <p><em>Your task: examine the evidence and reconstruct the craft process.</em></p>
+    </td>
+  </tr>
+</table>
 
 ## 🕹️ How to Play
 
-1. 🚪 **Enter the site** — Start your investigation in the Dholavira environment.
-2. 👀 **Look closely** — Explore the surroundings and inspect highlighted archaeological features.
-3. 🧾 **Gather clues** — Add discoveries to your Evidence Board.
-4. 📖 **Connect the dots** — Read Field Notes and archive entries to understand the historical context.
-5. 🧩 **Crack the challenge** — Arrange or select the right components and sequence to complete your mission.
-6. 🎉 **Unlock knowledge** — Review your result and discover the related Knowledge Card.
+1. **Enter the site** — Start your investigation in the Dholavira environment.
+2. **Explore carefully** — Move around and inspect highlighted archaeological features.
+3. **Gather clues** — Add discoveries to your Evidence Board.
+4. **Connect the evidence** — Use Field Notes and Knowledge Archive entries to understand the context.
+5. **Complete the mission** — Arrange or select the right components and sequence to solve the challenge.
+6. **Reflect on what you learned** — Review your result and the related Knowledge Card.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/sand-dune-divider.svg" alt="Layered, textured sand dunes" width="100%" />
-</p>
+---
 
-## 🧰 Built With
+## 🧰 Technology & Implementation
 
-| Part | Technology |
+| Area | Tools |
 | --- | --- |
-| ⚛️ Frontend | React 19, TypeScript |
-| 🧊 3D world | Three.js |
-| ⚡ Development & build | Vite 8 |
-| 🎨 Styling | Tailwind CSS 4 |
-| ✨ Animation | Motion |
-| 🧩 Icons | Lucide React |
-| ☁️ Deployment configuration | Vercel |
+| Frontend | React 19, TypeScript |
+| 3D environment | Three.js |
+| Build tooling | Vite 8 |
+| Styling | Tailwind CSS 4 |
+| Animation | Motion |
+| Icons | Lucide React |
+| Generative AI integration | Google GenAI SDK |
+| Deployment | Vercel |
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/sand-dune-divider.svg" alt="Layered, textured sand dunes" width="100%" />
-</p>
-
-## 🗺️ Project Map
+### Project structure
 
 ```text
 Dholavira-City-of-Clues/
-├── public/
-├── docs/
-│   ├── dholavira-readme-banner.svg
-│   ├── sand-dune-divider.svg
-│   ├── explore-3d-world.svg
-│   ├── investigate-clues.svg
-│   └── learn-through-history.svg
+├── docs/                   # README banner, dune navigation & divider artwork
+├── public/images/          # Visual assets used by the experience
 ├── src/
-│   ├── assets/             # Visual assets
 │   ├── components/
-│   │   ├── common/         # HUD, archive, evidence & utility modals
-│   │   ├── game3d/         # 3D scene, game HUD & inspection interface
-│   │   ├── missions/       # Water and artisan missions
+│   │   ├── common/         # Evidence, archive, notes & utility interfaces
+│   │   ├── game3d/         # 3D scene, HUD & archaeological inspection
+│   │   ├── missions/       # Water system & artisan challenges
 │   │   └── screens/        # Start screen, map & instructions
-│   ├── context/            # Game state and progress management
-│   ├── data/               # Missions, evidence, knowledge & quiz content
-│   ├── types/              # TypeScript game types
-│   ├── utils/              # Shared utilities and audio
+│   ├── context/            # Game state and progress
+│   ├── data/               # Mission, evidence & learning content
+│   ├── types/              # TypeScript types
+│   ├── utils/              # Shared utilities
 │   ├── App.tsx
-│   ├── index.css
 │   └── main.tsx
-├── index.html
 ├── package.json
+├── index.html
 ├── tsconfig.json
-├── vercel.json
 └── vite.config.ts
 ```
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/sand-dune-divider.svg" alt="Layered, textured sand dunes" width="100%" />
-</p>
+## 🚀 Run It Locally
 
-## 🚀 Run the Adventure Locally
+### Requirements
 
-Ready to explore? Get the project running on your machine.
-
-### You'll need
-- [Node.js](https://nodejs.org/) (18 or later recommended)
+- Node.js (18 or later recommended)
 - npm
 
-### 1. Clone the repository
+### Setup
 
 ```bash
 git clone https://github.com/tandlesanjana/Dholavira-City-of-Clues.git
 cd Dholavira-City-of-Clues
-```
-
-### 2. Install the dependencies
-
-```bash
 npm install
-```
-
-### 3. Start the development server
-
-```bash
 npm run dev
 ```
 
-Open the local URL shown in your terminal. The Vite development server is configured to use port **3000**.
+Open the local address printed in your terminal. The development server uses port **3000**.
 
-### 🏗️ Build & Check
+### Useful commands
 
-```bash
-npm run build    # Create the production build
-npm run preview  # Preview the production build
-npm run lint     # Run the TypeScript check
-```
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the local development server |
+| `npm run build` | Create the production build |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | Run the TypeScript check |
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/sand-dune-divider.svg" alt="Layered, textured sand dunes" width="100%" />
-</p>
+## ☁️ Deployment
 
-## ☁️ Deploy with Vercel
+This project is deployed on [Vercel](https://vercel.com/).
 
-1. Import this repository into [Vercel](https://vercel.com/).
+To deploy your own copy:
+
+1. Import the repository into Vercel.
 2. Select **Vite** as the framework preset.
 3. Set the build command to `npm run build`.
 4. Set the output directory to `dist`.
-5. Deploy — and share your archaeological adventure!
+5. Deploy your project.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/sand-dune-divider.svg" alt="Layered, textured sand dunes" width="100%" />
-</p>
+---
 
 ## 📜 A Note on History
 
-Dholavira was a major Harappan settlement on Khadir Bet in present-day Gujarat. Its remains offer fascinating evidence of planned urban spaces, stone architecture, water-management infrastructure, craft production, and the still-undeciphered Indus script.
+Dholavira was a major Harappan settlement on Khadir Bet in present-day Gujarat. Its remains provide evidence of planned urban spaces, stone architecture, water-management infrastructure, craft production, and the still-undeciphered Indus script.
 
-The game turns selected archaeological themes into interactive learning activities. Some systems are simplified into playable models; they are educational interpretations, not exact simulations of every historical process.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/sand-dune-divider.svg" alt="Layered, textured sand dunes" width="100%" />
-</p>
+The game translates selected archaeological themes into interactive learning activities. Some systems are simplified into playable models; they are educational interpretations, not exact simulations of every historical process.
 
 ## 🎯 Why This Project?
 
-To make archaeological heritage more approachable through exploration and problem-solving — and to help players see the connections between history, engineering, technology, and everyday life in the ancient Indus Valley.
-
----
+The aim is to make archaeological heritage more approachable through exploration and problem-solving — and to help players discover the connections between history, engineering, technology, and everyday life in the ancient Indus Valley.
 
 <p align="center">
   <strong>🗝️ Every clue tells a story. Every discovery brings the past closer.</strong>
   <br /><br />
   Made with curiosity for the mysteries of the past.
   <br />
+  <a href="https://dholavira-city-of-clues.vercel.app/">▶ Play Dholavira: City of Clues</a>
+  &nbsp; · &nbsp;
   <a href="https://github.com/tandlesanjana/Dholavira-City-of-Clues">⭐ Explore the repository</a>
 </p>
