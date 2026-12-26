@@ -1,157 +1,168 @@
-# Dholavira: City of Clues 🏛️🏺
+# Dholavira: City of Clues 🏛️
 
-> **An immersive 3D archaeological mystery & serious-game exploration of the ancient Indus Valley Civilization metropolis of Dholavira (Khādir Bet, Rann of Kutch, Gujarat).**
+> An interactive archaeological mystery game that turns the history and engineering of the Harappan city of Dholavira into an evidence-led exploration experience.
 
-[![Built with React](https://img.shields.io/badge/Built%20with-React%2019-61dafb?logo=react)](https://react.dev/)
-[![Three.js](https://img.shields.io/badge/3D%20Engine-Three.js-black?logo=three.js)](https://threejs.org/)
-[![Vite](https://img.shields.io/badge/Bundler-Vite%208-646cff?logo=vite)](https://vitejs.dev/)
-[![Tailwind CSS](https://img.shields.io/badge/Styling-Tailwind%20CSS-38bdf8?logo=tailwindcss)](https://tailwindcss.com/)
-[![Deployed on Vercel](https://img.shields.io/badge/Deploy-Vercel-black?logo=vercel)](https://vercel.com/)
+Explore a 3D reconstruction-inspired environment, investigate archaeological clues, and solve challenges based on the water-management systems and craft traditions of the Indus Valley Civilization.
 
----
+## 🎮 About the Game
 
-## 📖 Overview
+**Dholavira: City of Clues** places the player in the role of an archaeological investigator exploring the ancient settlement on Khadir Bet in the Great Rann of Kutch, Gujarat. The game combines exploration, evidence collection, interactive puzzles, and short learning activities to make archaeological concepts easier to understand.
 
-**Dholavira: City of Clues** puts you in the boots of a junior field archaeologist on the arid island plateau of Khādir Bet. Step back over 4,500 years into the Bronze Age to explore, decode, and reconstruct the engineering marvels of the Harappan Civilization.
+Rather than presenting history as a collection of facts, the game follows an investigation cycle:
 
-Unlike conventional games, every clue, architectural structure, and water management puzzle is directly grounded in real-world excavation reports and archaeological findings from the Archaeological Survey of India (ASI).
+**Explore → Inspect → Collect Evidence → Solve a Challenge → Reconstruct → Learn**
 
----
+The experience is designed as an educational *serious game*: gameplay is connected to archaeological themes, and the in-game archive provides supporting notes and source references.
 
 ## ✨ Key Features
 
-### 1. 🚶 AAA 3D Field Archaeologist Avatar
-- **Authentic Expedition Character**: Custom-modeled adventurer featuring an olive-green field jacket, popped collar, low chignon bun with an antique hairpin, tactical charcoal cargo trousers, and lugged desert boots.
-- **Realistic Expedition Gear**: Heavy canvas backpack with dual bedrolls (top foam sleeping mat and bottom rolled scroll), coiled climbing rope, vintage brass pocket watch/compass hanging at the hip, water canteen, and a field journal with stylus in hand.
-- **Lifelike Animations**: Responsive third-person movement, natural walk cadence, and idle breathing cycles.
+### 1. Interactive 3D Exploration
+- Explore a 3D environment inspired by the archaeological landscape and built structures of Dholavira.
+- Switch between **third-person**, **isometric**, and **drone** camera perspectives.
+- Use camera zoom, reset, focus, and time-of-day controls.
+- Switch between the 3D exploration scene, a cinematic showcase, and a 2D cartographic survey-plan view.
 
-### 2. 🏛️ Complete Archaeological Reconstruction of Dholavira
-- **The Citadel (Acropolis)**: Elevated fortified stone podium, imposing North Gateway, twin guard bastions, carved limestone column bases, and council terraces.
-- **The Great Eastern Reservoir**: Mammoth rock-cut and stone-masonry stepped lake with 5 descending tiers of ghats, reflecting animated turquoise waters.
-- **Megalithic Funerary Complex**: Unique spoked-wheel cairn circle tombs, stepped hemispherical tumuli, and megalithic cist burials on the western terrace.
-- **Hydraulic Civil Engineering**: Seasonal stream check-dams (Manhar & Mansar nullahs), stone-lined inlet chutes, desilting chambers, sluice gates, and covered municipal drainage networks.
-- **Grand Paved Thoroughfares**: Ceremonial avenues and processional streets with raised limestone kerbstones connecting civic and residential quarters.
-- **Active Stone Fountains**: Monumental carved stone aeration fountains in the Ceremonial Plaza and canal sluice cascades with dynamic splashing water.
+### 2. Evidence-Based Investigation
+- Inspect archaeological features and discover clues across the environment.
+- Review evidence cards containing descriptions, archaeological context, materials, period information, and source citations.
+- Track collected clues through the Evidence Board.
+- Maintain an editable Field Notes journal during exploration.
 
-### 3. 🔍 Gameplay & Investigative Missions
-- **Field Notes & Archive**: Gather source-linked evidence cards, decipher Indus script symbols, and catalog Harappan artifacts.
-- **Interactive Hydraulic Simulation**: Inspect sluice mechanisms, desilting basins, and water level gauges to restore the ancient city's water flow.
-- **Multiple Camera Angles**:
-  - **Explorer Mode**: Dynamic third-person over-the-shoulder chase camera.
-  - **Isometric Mode**: Tactical architectural survey view.
-  - **Drone Mode**: High-altitude cinematic aerial perspective.
+### 3. Interactive Learning Missions
 
----
+| Mission | Theme | Challenge |
+| --- | --- | --- |
+| **Restore the Water System** | Water management and civil engineering | Collect evidence and reconstruct the sequence of Dholavira's water-harvesting and storage network. |
+| **The Artisan's Challenge** | Craft technology and material science | Explore carnelian bead production and reconstruct the use of specialist drill tools and techniques. |
 
-## 🎮 Controls
+The first mission focuses on the logic of water collection, sediment control, channels, reservoirs, and controlled access. The second introduces the materials and processes associated with Harappan bead-making.
 
-| Action | Control |
-| :--- | :--- |
-| **Move Explorer** | `W` `A` `S` `D` or `Arrow Keys` |
-| **Orbit Camera** | `Right Click + Drag` or `Left Click + Drag` |
-| **Zoom View** | `Mouse Scroll Wheel` |
-| **Field Journal / Notes** | `N` Key or Top Navigation Button |
-| **Evidence & Archive** | Top HUD Buttons |
-| **Camera Switcher** | Bottom Right HUD (`Explorer` / `Isometric` / `Drone`) |
+### 4. Knowledge Archive
+- Unlock topic-based Knowledge Cards as missions are completed.
+- Explore additional topics including Dholavira's urban planning and the famous ten-sign Indus inscription.
+- Read concise explanations connected to the game's evidence and references.
 
----
+### 5. Progress and Accessibility
+- Save game progress locally through the game's state-management system.
+- Track collected evidence, completed missions, and unlocked knowledge.
+- Use hints when a puzzle becomes difficult.
+- Adjust difficulty, sound, and text size in Settings.
+- Record pre-game and post-game knowledge-test scores through the Evaluation section.
+
+## 🧭 How to Play
+
+1. **Start the investigation** and enter the Dholavira exploration environment.
+2. **Explore the site** and inspect highlighted archaeological features.
+3. **Collect evidence** to add discoveries to the Evidence Board.
+4. **Read the field notes and archive entries** to understand the historical context behind each clue.
+5. **Complete the mission challenge** by arranging or selecting the appropriate components and sequence.
+6. **Review the result** and unlock the related Knowledge Card.
 
 ## 🛠️ Tech Stack
 
-- **Frontend**: React 19, TypeScript
-- **3D Graphics & Rendering**: Three.js, Custom PBR Textures & Normal Maps, ACES Filmic Tone Mapping
-- **UI & Styling**: Tailwind CSS, Lucide React Icons, Motion
-- **Build Tool**: Vite 8 (Sub-2 second production builds)
-- **Deployment Platform**: Vercel (Configured via `vercel.json`)
+| Area | Technologies |
+| --- | --- |
+| Frontend | React 19, TypeScript |
+| 3D rendering | Three.js |
+| Build tool and development server | Vite 8 |
+| Styling | Tailwind CSS 4 |
+| Icons | Lucide React |
+| Animation | Motion |
+| Deployment configuration | Vercel |
 
----
+## 📁 Project Structure
 
-## 🚀 Local Development
+```text
+Dholavira-City-of-Clues/
+├── public/
+├── src/
+│   ├── assets/             # Visual assets
+│   ├── components/
+│   │   ├── common/         # HUD, archive, evidence and utility modals
+│   │   ├── game3d/         # 3D scene, game HUD and inspection interface
+│   │   ├── missions/       # Water and artisan mission components
+│   │   └── screens/        # Start screen, map and game instructions
+│   ├── context/            # Game state and progress management
+│   ├── data/               # Missions, evidence, knowledge and quiz content
+│   ├── types/              # TypeScript game types
+│   ├── utils/              # Shared utilities and audio
+│   ├── App.tsx
+│   ├── index.css
+│   └── main.tsx
+├── index.html
+├── package.json
+├── tsconfig.json
+├── vercel.json
+└── vite.config.ts
+```
+
+## 🚀 Getting Started
 
 ### Prerequisites
-- Node.js 18+ installed on your system
-- npm or yarn
+- Node.js (18 or later recommended)
+- npm
 
 ### Installation
-```bash
-# 1. Clone the repository
-git clone https://github.com/your-username/dholavira-city-of-clues.git
-cd dholavira-city-of-clues
 
-# 2. Install dependencies
+Clone the repository:
+
+```bash
+git clone https://github.com/tandlesanjana/Dholavira-City-of-Clues.git
+cd Dholavira-City-of-Clues
+```
+
+Install dependencies:
+
+```bash
 npm install
+```
 
-# 3. Start local development server
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-Visit `http://localhost:3000` in your web browser.
+Open the local URL shown in your terminal. The Vite development server is configured to use port **3000**.
 
----
-
-## ☁️ Deploying to Vercel
-
-This repository includes a pre-configured `vercel.json` file ready for one-click deployment.
-
-### Option 1: Deploy with Vercel Web Dashboard (Recommended)
-
-1. Push your code to a GitHub, GitLab, or Bitbucket repository.
-2. Go to [Vercel Dashboard](https://vercel.com/dashboard) and click **"Add New..."** > **"Project"**.
-3. Import your repository from GitHub.
-4. Vercel will automatically detect the settings:
-   - **Framework Preset**: `Vite`
-   - **Build Command**: `npm run build`
-   - **Output Directory**: `dist`
-5. Click **"Deploy"**. Your game will be live on an official `.vercel.app` URL within 60 seconds!
-
----
-
-### Option 2: Deploy using Vercel CLI
+### Build for Production
 
 ```bash
-# 1. Install Vercel CLI globally
-npm i -g vercel
-
-# 2. Log in to your Vercel account
-vercel login
-
-# 3. Deploy to production
-vercel --prod
-```
-
-When prompted:
-- **Set up and deploy?**: `y`
-- **Which scope?**: Select your account
-- **Link to existing project?**: `n`
-- **What's your project's name?**: `dholavira-city-of-clues`
-- **In which directory is your code located?**: `./`
-
----
-
-## 📜 Build Scripts
-
-```bash
-# Start local development server on port 3000
-npm run dev
-
-# Compile TypeScript and build production bundle in /dist
 npm run build
+```
 
-# Preview production build locally
+Preview the production build locally:
+
+```bash
 npm run preview
+```
 
-# Type-check codebase with TypeScript compiler
+Run the TypeScript check:
+
+```bash
 npm run lint
 ```
 
+## ☁️ Deployment
+
+The repository includes a `vercel.json` configuration for Vite deployment.
+
+1. Import this GitHub repository into Vercel.
+2. Set the framework preset to **Vite**.
+3. Use `npm run build` as the build command.
+4. Set `dist` as the output directory.
+5. Deploy the project.
+
+## 📚 Historical Context
+
+Dholavira was a major Harappan settlement located on Khadir Bet in present-day Gujarat. Its archaeological remains provide evidence of carefully planned urban spaces, substantial stone architecture, water-management infrastructure, craft production, and the still-undeciphered Indus script.
+
+The game uses these themes as the basis for its exploration and learning activities. Some interactions simplify complex archaeological systems into playable models; these reconstructions are intended to teach underlying concepts and should not be treated as exact simulations of every historical process.
+
+## 🎯 Project Goal
+
+To make archaeological heritage more approachable through interactive exploration and problem-solving, while encouraging players to connect historical evidence with engineering, technology, and everyday life in the ancient Indus Valley Civilization.
+
 ---
 
-## 🏛️ Archaeological Accuracy Note
-
-All spatial layouts, hydraulic channels, and material textures are modeled in accordance with archaeological reports on Dholavira published by the Archaeological Survey of India (ASI) and UNESCO World Heritage documentation (Site Ref: 1642).
-
----
-
-## 📄 License
-
-MIT License. Open for educational, academic, and non-commercial research use.
+**Repository:** [tandlesanjana/Dholavira-City-of-Clues](https://github.com/tandlesanjana/Dholavira-City-of-Clues)
