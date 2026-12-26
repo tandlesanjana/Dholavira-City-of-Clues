@@ -3,9 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Explore-3D%20World-8B6F47?style=for-the-badge" alt="Explore 3D World" />
-  <img src="https://img.shields.io/badge/Investigate-Discover%20Clues-C18B4A?style=for-the-badge" alt="Investigate" />
-  <img src="https://img.shields.io/badge/Learn-Play%20With%20History-557A6A?style=for-the-badge" alt="Learn" />
+  <a href="https://dholavira-city-of-clues.vercel.app/"><strong>🧭 Explore the 3D World</strong></a>
+  &nbsp; ✦ &nbsp;
+  <a href="https://dholavira-city-of-clues.vercel.app/"><strong>🔎 Investigate & Discover Clues</strong></a>
+  &nbsp; ✦ &nbsp;
+  <a href="https://dholavira-city-of-clues.vercel.app/"><strong>🏺 Learn Through History</strong></a>
 </p>
 
 ---
