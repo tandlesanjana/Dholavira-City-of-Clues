@@ -3,11 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://dholavira-city-of-clues.vercel.app/"><strong>🧭 Explore the 3D World</strong></a>
-  &nbsp; ✦ &nbsp;
-  <a href="https://dholavira-city-of-clues.vercel.app/"><strong>🔎 Investigate & Discover Clues</strong></a>
-  &nbsp; ✦ &nbsp;
-  <a href="https://dholavira-city-of-clues.vercel.app/"><strong>🏺 Learn Through History</strong></a>
+  <a href="https://dholavira-city-of-clues.vercel.app/"><img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/explore-3d-world.svg" alt="Explore the 3D World" width="32%" /></a>
+  <a href="https://dholavira-city-of-clues.vercel.app/"><img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/investigate-clues.svg" alt="Investigate and Discover Clues" width="32%" /></a>
+  <a href="https://dholavira-city-of-clues.vercel.app/"><img src="https://raw.githubusercontent.com/tandlesanjana/Dholavira-City-of-Clues/main/docs/learn-through-history.svg" alt="Learn Through History" width="32%" /></a>
 </p>
 
 ---
@@ -85,7 +83,10 @@ Follow the story of Harappan craftsmanship through carnelian bead production. Ex
 Dholavira-City-of-Clues/
 ├── public/
 ├── docs/
-│   └── dholavira-readme-banner.svg
+│   ├── dholavira-readme-banner.svg
+│   ├── explore-3d-world.svg
+│   ├── investigate-clues.svg
+│   └── learn-through-history.svg
 ├── src/
 │   ├── assets/             # Visual assets
 │   ├── components/
